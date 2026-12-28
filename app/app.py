@@ -206,7 +206,7 @@ def main():
     if same(st.query_params.get("results", ""), os.environ.get("TTS_RESULTS_CODE")):
         results_page(len(clips))
         return
-    check_access()
+    #check_access()
     if "rater" not in st.session_state:
         start_page(len(clips))
         return
