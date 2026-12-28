@@ -1,5 +1,4 @@
 """Blind listening test. Scores are saved to a Google Sheet after every page."""
-import hmac
 import json
 import random
 import re
@@ -85,23 +84,6 @@ def make_pages(rater, clips):
         pages += [group[i:i + CLIPS_PER_PAGE] for i in range(0, len(group), CLIPS_PER_PAGE)]
     rng.shuffle(pages)
     return pages
-
-
-def check_access():
-    if any(not st.secrets.get(k) for k in ("sheet_url", "sheet_key", "access_code")):
-        st.error("Setup is not finished: the app's secrets are missing.")
-        st.stop()
-    if st.session_state.get("allowed"):
-        return
-    given = st.query_params.get("code", "")
-    if not given:
-        given = st.text_input("Access code", help="It was sent to you with the link.")
-    if hmac.compare_digest(given.strip().encode(), str(st.secrets["access_code"]).encode()):
-        st.session_state.allowed = True
-        return
-    if given:
-        st.error("That code is not right. Please open the full link you were sent.")
-    st.stop()
 
 
 def start_page(total):
@@ -201,9 +183,37 @@ def rating_page(page, number, page_count, total):
     st.rerun()
 
 
+def connection_check():
+    st.title("Connection check")
+    try:
+        url, key = st.secrets["sheet_url"].strip(), st.secrets["sheet_key"]
+    except Exception:
+        st.error("NOT CONNECTED: sheet_url or sheet_key is missing in Streamlit Secrets.")
+        return
+    st.write("This app is using the script link that ends with:")
+    st.code(url[-20:])
+    try:
+        call_sheet("load", rater="Connection check")
+        st.success("CONNECTED: the script answered and the key is correct.")
+    except SheetError as e:
+        st.error(f"NOT CONNECTED: {e}")
+        return
+    if st.button("Save one test row"):
+        row = {"line": 1, "type": "test", "text": "test", "model": "TEST",
+               "emotion_setting": "Off", "naturalness": 3, "similarity": 3,
+               "pronunciation": 3, "clarity": 3, "id": "test"}
+        try:
+            call_sheet("save", rater="Test", total=51, ratings=[row])
+            st.success("SAVED: now look for the Test row in the Ratings tab.")
+        except SheetError as e:
+            st.error(f"NOT SAVED: {e}")
+
+
 def main():
     st.html(STYLE)
-    check_access()
+    if "check" in st.query_params:
+        connection_check()
+        return
     clips = load_clips()
     if "rater" not in st.session_state:
         start_page(len(clips))
