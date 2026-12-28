@@ -1,0 +1,410 @@
+[
+ {
+  "id": "voxcpm2_5steps_01",
+  "line": "01",
+  "type": "hindi",
+  "text": "आप कैसे हैं? आज का दिन कैसा रहा?",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_10steps_01",
+  "line": "01",
+  "type": "hindi",
+  "text": "आप कैसे हैं? आज का दिन कैसा रहा?",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "chatterbox_hindi_01",
+  "line": "01",
+  "type": "hindi",
+  "text": "आप कैसे हैं? आज का दिन कैसा रहा?",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "maya2_01",
+  "line": "01",
+  "type": "hindi",
+  "text": "आप कैसे हैं? आज का दिन कैसा रहा?",
+  "model": "Maya 2",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_5steps_02",
+  "line": "02",
+  "type": "hindi long",
+  "text": "हमारे संस्थान का पुस्तकालय देर रात तक खुला रहता है, इसलिए छात्र वहाँ आराम से पढ़ सकते हैं।",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_10steps_02",
+  "line": "02",
+  "type": "hindi long",
+  "text": "हमारे संस्थान का पुस्तकालय देर रात तक खुला रहता है, इसलिए छात्र वहाँ आराम से पढ़ सकते हैं।",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "chatterbox_hindi_02",
+  "line": "02",
+  "type": "hindi long",
+  "text": "हमारे संस्थान का पुस्तकालय देर रात तक खुला रहता है, इसलिए छात्र वहाँ आराम से पढ़ सकते हैं।",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "maya2_02",
+  "line": "02",
+  "type": "hindi long",
+  "text": "हमारे संस्थान का पुस्तकालय देर रात तक खुला रहता है, इसलिए छात्र वहाँ आराम से पढ़ सकते हैं।",
+  "model": "Maya 2",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_5steps_03",
+  "line": "03",
+  "type": "hinglish",
+  "text": "आज की meeting cancel हो गई है।",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_10steps_03",
+  "line": "03",
+  "type": "hinglish",
+  "text": "आज की meeting cancel हो गई है।",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "chatterbox_hindi_03",
+  "line": "03",
+  "type": "hinglish",
+  "text": "आज की meeting cancel हो गई है।",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "maya2_03",
+  "line": "03",
+  "type": "hinglish",
+  "text": "आज की meeting cancel हो गई है।",
+  "model": "Maya 2",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_5steps_04",
+  "line": "04",
+  "type": "hinglish",
+  "text": "Assignment submit करने की last date क्या है?",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_10steps_04",
+  "line": "04",
+  "type": "hinglish",
+  "text": "Assignment submit करने की last date क्या है?",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "chatterbox_hindi_04",
+  "line": "04",
+  "type": "hinglish",
+  "text": "Assignment submit करने की last date क्या है?",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "maya2_04",
+  "line": "04",
+  "type": "hinglish",
+  "text": "Assignment submit करने की last date क्या है?",
+  "model": "Maya 2",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_5steps_05",
+  "line": "05",
+  "type": "numbers",
+  "text": "कुल फीस पच्चीस हज़ार रुपये है।",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_10steps_05",
+  "line": "05",
+  "type": "numbers",
+  "text": "कुल फीस पच्चीस हज़ार रुपये है।",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "chatterbox_hindi_05",
+  "line": "05",
+  "type": "numbers",
+  "text": "कुल फीस पच्चीस हज़ार रुपये है।",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "maya2_05",
+  "line": "05",
+  "type": "numbers",
+  "text": "कुल फीस पच्चीस हज़ार रुपये है।",
+  "model": "Maya 2",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_5steps_06",
+  "line": "06",
+  "type": "digits",
+  "text": "क्लास 15 January को 9:30 बजे होगी।",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_10steps_06",
+  "line": "06",
+  "type": "digits",
+  "text": "क्लास 15 January को 9:30 बजे होगी।",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "chatterbox_hindi_06",
+  "line": "06",
+  "type": "digits",
+  "text": "क्लास 15 January को 9:30 बजे होगी।",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "maya2_06",
+  "line": "06",
+  "type": "digits",
+  "text": "क्लास 15 January को 9:30 बजे होगी।",
+  "model": "Maya 2",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_5steps_07",
+  "line": "07",
+  "type": "names",
+  "text": "डॉक्टर शर्मा IIT Gandhinagar में AI पढ़ाते हैं।",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_10steps_07",
+  "line": "07",
+  "type": "names",
+  "text": "डॉक्टर शर्मा IIT Gandhinagar में AI पढ़ाते हैं।",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "chatterbox_hindi_07",
+  "line": "07",
+  "type": "names",
+  "text": "डॉक्टर शर्मा IIT Gandhinagar में AI पढ़ाते हैं।",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "maya2_07",
+  "line": "07",
+  "type": "names",
+  "text": "डॉक्टर शर्मा IIT Gandhinagar में AI पढ़ाते हैं।",
+  "model": "Maya 2",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_5steps_08",
+  "line": "08",
+  "type": "happy",
+  "text": "वाह, आपका result तो बहुत अच्छा आया है!",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_5steps_emotion_08",
+  "line": "08",
+  "type": "happy",
+  "text": "वाह, आपका result तो बहुत अच्छा आया है!",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "On"
+ },
+ {
+  "id": "voxcpm2_10steps_08",
+  "line": "08",
+  "type": "happy",
+  "text": "वाह, आपका result तो बहुत अच्छा आया है!",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_10steps_emotion_08",
+  "line": "08",
+  "type": "happy",
+  "text": "वाह, आपका result तो बहुत अच्छा आया है!",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "On"
+ },
+ {
+  "id": "chatterbox_hindi_08",
+  "line": "08",
+  "type": "happy",
+  "text": "वाह, आपका result तो बहुत अच्छा आया है!",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "chatterbox_hindi_emotion_08",
+  "line": "08",
+  "type": "happy",
+  "text": "वाह, आपका result तो बहुत अच्छा आया है!",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "On"
+ },
+ {
+  "id": "maya2_08",
+  "line": "08",
+  "type": "happy",
+  "text": "वाह, आपका result तो बहुत अच्छा आया है!",
+  "model": "Maya 2",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "maya2_emotion_08",
+  "line": "08",
+  "type": "happy",
+  "text": "वाह, आपका result तो बहुत अच्छा आया है!",
+  "model": "Maya 2",
+  "emotion_setting": "On"
+ },
+ {
+  "id": "voxcpm2_5steps_09",
+  "line": "09",
+  "type": "sad",
+  "text": "मुझे अफ़सोस है, इस बार selection नहीं हो पाया।",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_5steps_emotion_09",
+  "line": "09",
+  "type": "sad",
+  "text": "मुझे अफ़सोस है, इस बार selection नहीं हो पाया।",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "On"
+ },
+ {
+  "id": "voxcpm2_10steps_09",
+  "line": "09",
+  "type": "sad",
+  "text": "मुझे अफ़सोस है, इस बार selection नहीं हो पाया।",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_10steps_emotion_09",
+  "line": "09",
+  "type": "sad",
+  "text": "मुझे अफ़सोस है, इस बार selection नहीं हो पाया।",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "On"
+ },
+ {
+  "id": "chatterbox_hindi_09",
+  "line": "09",
+  "type": "sad",
+  "text": "मुझे अफ़सोस है, इस बार selection नहीं हो पाया।",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "chatterbox_hindi_emotion_09",
+  "line": "09",
+  "type": "sad",
+  "text": "मुझे अफ़सोस है, इस बार selection नहीं हो पाया।",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "On"
+ },
+ {
+  "id": "maya2_09",
+  "line": "09",
+  "type": "sad",
+  "text": "मुझे अफ़सोस है, इस बार selection नहीं हो पाया।",
+  "model": "Maya 2",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "maya2_emotion_09",
+  "line": "09",
+  "type": "sad",
+  "text": "मुझे अफ़सोस है, इस बार selection नहीं हो पाया।",
+  "model": "Maya 2",
+  "emotion_setting": "On"
+ },
+ {
+  "id": "voxcpm2_5steps_10",
+  "line": "10",
+  "type": "angry",
+  "text": "मैंने कितनी बार कहा था, time पर आया करो!",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_5steps_emotion_10",
+  "line": "10",
+  "type": "angry",
+  "text": "मैंने कितनी बार कहा था, time पर आया करो!",
+  "model": "VoxCPM2 (5 steps)",
+  "emotion_setting": "On"
+ },
+ {
+  "id": "voxcpm2_10steps_10",
+  "line": "10",
+  "type": "angry",
+  "text": "मैंने कितनी बार कहा था, time पर आया करो!",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "voxcpm2_10steps_emotion_10",
+  "line": "10",
+  "type": "angry",
+  "text": "मैंने कितनी बार कहा था, time पर आया करो!",
+  "model": "VoxCPM2 (10 steps)",
+  "emotion_setting": "On"
+ },
+ {
+  "id": "chatterbox_hindi_10",
+  "line": "10",
+  "type": "angry",
+  "text": "मैंने कितनी बार कहा था, time पर आया करो!",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "Off"
+ },
+ {
+  "id": "chatterbox_hindi_emotion_10",
+  "line": "10",
+  "type": "angry",
+  "text": "मैंने कितनी बार कहा था, time पर आया करो!",
+  "model": "Chatterbox Hindi",
+  "emotion_setting": "On"
+ },
+ {
+  "id": "maya2_10",
+  "line": "10",
+  "type": "angry",
+  "text": "मैंने कितनी बार कहा था, time पर आया करो!",
+  "model": "Maya 2",
+  "emotion_setting": "Off"
+ }
+]

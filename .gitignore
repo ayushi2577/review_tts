@@ -1,0 +1,7 @@
+0_SETUP_STEPS.txt
+1_google_sheet_code.txt
+2_streamlit_secrets.txt
+results/
+.env_app/
+.tools/
+WHATSAPP_LINK.txt
