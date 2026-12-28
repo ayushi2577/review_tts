@@ -199,12 +199,35 @@ def rating_page(page, number, page_count, total):
     st.session_state.done.update(scores)
     st.rerun()
 
+def connection_check():
+    st.title("Connection check")
+    try:
+        url, key = st.secrets["sheet_url"].strip(), st.secrets["sheet_key"]
+    except Exception:
+        st.error("NOT CONNECTED: sheet_url or sheet_key is missing in Streamlit Secrets.")
+        return
+    st.write("This app is using the script link that ends with:")
+    st.code(url[-20:])
+    try:
+        call_sheet("load", rater="Connection check")
+        st.success("CONNECTED: the script answered and the key is correct.")
+    except SheetError as e:
+        st.error(f"NOT CONNECTED: {e}")
+        return
+    if st.button("Save one test row"):
+        row = {"line": 1, "type": "test", "text": "test", "model": "TEST",
+               "emotion_setting": "Off", "naturalness": 3, "similarity": 3,
+               "pronunciation": 3, "clarity": 3, "id": "test"}
+        try:
+            call_sheet("save", rater="Test", total=51, ratings=[row])
+            st.success("SAVED: now look for the Test row in the Ratings tab.")
+        except SheetError as e:
+            st.error(f"NOT SAVED: {e}")
 
 def main():
     st.html(STYLE)
-    clips = load_clips()
-    if same(st.query_params.get("results", ""), os.environ.get("TTS_RESULTS_CODE")):
-        results_page(len(clips))
+    if "check" in st.query_params:
+        connection_check()
         return
     #check_access()
     if "rater" not in st.session_state:
